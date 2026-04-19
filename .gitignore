@@ -1,0 +1,53 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Machine Learning / Data files
+# (Ignore large weights, models, and datasets)
+*.mat
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+*.onnx
+backend/Data/
+# Uncomment the below if you want to ignore all video/image files generally:
+# *.mp4
+# *.avi
+# *.png
+# *.jpg
+
+# Node.js / Frontend
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# Build Outputs (Frontend)
+frontend/dist/
+frontend/build/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
